@@ -7,7 +7,7 @@
 
 <h1 align="center">Free Mac apps, going open source</h1>
 
-<p align="center">64 native Mac apps for Apple silicon. No account, no subscription.</p>
+<p align="center">65 native Mac apps for Apple silicon. No account, no subscription.</p>
 
 <p align="center">
   <a href="https://macloving.app/apps"><strong>Browse the apps</strong></a> ·
@@ -18,7 +18,7 @@
 
 ## Open source so far
 
-The code for these 52 apps is public. The others are free to download, and their code follows in batches.
+The code for these 53 apps is public. The others are free to download, and their code follows in batches.
 
 - [**BrowserPick**](https://github.com/maclovingapp-org/BrowserPick): The right browser for every link.
 - [**ClipboardPop**](https://github.com/maclovingapp-org/ClipboardPop): A fast, private clipboard history in your menu bar.
@@ -71,6 +71,7 @@ The code for these 52 apps is public. The others are free to download, and their
 - [**Tilewise**](https://github.com/maclovingapp-org/Tilewise): Put any window on a half, a third, a quarter or a zone you draw, with one shortcut or one drag.
 - [**Torrentia**](https://github.com/maclovingapp-org/Torrentia): A native, private BitTorrent client for your Mac.
 - [**Transcode**](https://github.com/maclovingapp-org/Transcode): Convert video, audio and images fast, on Apple's own engines.
+- [**TuneTag**](https://github.com/maclovingapp-org/TuneTag): Fix the tags, artwork and file names of your music.
 - [**Typio**](https://github.com/maclovingapp-org/typio): Type a short shortcut, get your saved text, in any app.
 - [**macloving-kit**](https://github.com/maclovingapp-org/macloving-kit): the Swift package the apps share for updates, the About window and onboarding.
 
@@ -132,6 +133,7 @@ The code for these 52 apps is public. The others are free to download, and their
 | [**Murmura**](https://github.com/maclovingapp-org/Murmura) | Mix rain, wind, a café, a fire, waves and coloured noise into the room you work best in. | [Download](https://macloving.app/download/murmura) |
 | [**Scribewell**](https://macloving.app/apps/scribewell) | Turn audio and video files into editable transcripts with speakers, timestamps and subtitles, all on your Mac. | [Download](https://macloving.app/download/scribewell) |
 | [**Sonique**](https://github.com/maclovingapp-org/Sonique) | Record, edit and mix audio on your Mac, with built-in effects, Audio Units and export to every common format. | [Download](https://macloving.app/download/sonique) |
+| [**TuneTag**](https://github.com/maclovingapp-org/TuneTag) | Fix the tags, artwork and file names of your music. | [Download](https://macloving.app/download/tunetag) |
 
 ## Files and documents
 
